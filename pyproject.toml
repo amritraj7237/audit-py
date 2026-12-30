@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-py"
+version = "0.1.0"
+description = "Checks a small Python web app for keys in code, open routes and vulnerable packages"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["packaging>=24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+audit-py = "audit_py.cli:main"
+
+[tool.setuptools]
+packages = ["audit_py"]
+
+[tool.setuptools.package-data]
+audit_py = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

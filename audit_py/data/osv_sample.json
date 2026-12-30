@@ -1,0 +1,411 @@
+{
+ "fetched": "2026-12-30",
+ "source": "https://api.osv.dev/v1/query",
+ "packages": {
+  "django==6.1.4": [],
+  "fastapi==0.170.4": [],
+  "flask-login==0.6.3": [],
+  "flask==0.12": [
+   {
+    "id": "GHSA-562c-5r94-xh97",
+    "aliases": [
+     "CVE-2018-1000656",
+     "PYSEC-2018-66"
+    ],
+    "database_specific": {
+     "severity": "HIGH"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "0.12.3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "GHSA-5wv5-4vpf-pj6m",
+    "aliases": [
+     "CVE-2019-1010083",
+     "PYSEC-2019-179"
+    ],
+    "database_specific": {
+     "severity": "HIGH"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "1.0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "GHSA-68rp-wp8r-4726",
+    "aliases": [
+     "CVE-2026-27205",
+     "PYSEC-2026-2151"
+    ],
+    "database_specific": {
+     "severity": "LOW"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "3.1.3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "GHSA-m2qf-hxjv-5gpq",
+    "aliases": [
+     "CVE-2023-30861",
+     "PYSEC-2023-62"
+    ],
+    "database_specific": {
+     "severity": "HIGH"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "2.3.0"
+         },
+         {
+          "fixed": "2.3.2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "2.2.5"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2018-66",
+    "aliases": [
+     "CVE-2018-1000656",
+     "GHSA-562c-5r94-xh97"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "0.12.3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2019-179",
+    "aliases": [
+     "CVE-2019-1010083",
+     "GHSA-5wv5-4vpf-pj6m"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "1.0"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2023-62",
+    "aliases": [
+     "CVE-2023-30861",
+     "GHSA-m2qf-hxjv-5gpq"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "2.2.5"
+         },
+         {
+          "introduced": "2.3.0"
+         },
+         {
+          "fixed": "2.3.2"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2026-2151",
+    "aliases": [
+     "CVE-2026-27205",
+     "GHSA-68rp-wp8r-4726"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "flask",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "3.1.3"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "flask==3.1.3": [],
+  "pyyaml==5.3": [
+   {
+    "id": "GHSA-6757-jp84-gxfx",
+    "aliases": [
+     "CVE-2020-1747",
+     "PYSEC-2020-96"
+    ],
+    "database_specific": {
+     "severity": "CRITICAL"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "pyyaml",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "5.1b7"
+         },
+         {
+          "fixed": "5.3.1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "GHSA-8q59-q68h-6hv4",
+    "aliases": [
+     "CVE-2020-14343",
+     "PYSEC-2021-142"
+    ],
+    "database_specific": {
+     "severity": "CRITICAL"
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "pyyaml",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "5.4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2020-96",
+    "aliases": [
+     "CVE-2020-1747",
+     "GHSA-6757-jp84-gxfx"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "pyyaml",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "5.1"
+         },
+         {
+          "fixed": "5.3.1"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "PYSEC-2021-142",
+    "aliases": [
+     "CVE-2020-14343",
+     "GHSA-8q59-q68h-6hv4"
+    ],
+    "database_specific": {
+     "severity": null
+    },
+    "affected": [
+     {
+      "package": {
+       "name": "pyyaml",
+       "ecosystem": "PyPI"
+      },
+      "ranges": [
+       {
+        "type": "ECOSYSTEM",
+        "events": [
+         {
+          "introduced": "0"
+         },
+         {
+          "fixed": "5.4"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+# Old and loose versions on purpose.
+flask==0.12
+pyyaml==5.3
+fastapi
+django>=4.2

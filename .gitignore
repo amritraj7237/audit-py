@@ -1,0 +1,11 @@
+*.sqlite3
+*.db-journal
+*.db
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.venv/
+build/
+report.json
+# private notes, not part of the project
+EMAIL.md
